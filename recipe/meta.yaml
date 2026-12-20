@@ -3,7 +3,7 @@
 
 package:
   name: r-skellam
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: eca9cd09eaf25689e53370f926948efafc7a1735891b9f302b2fbd5038f12add
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
